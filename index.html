@@ -275,7 +275,7 @@ body{font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;background
 <div class="top-progress-bar"><div class="top-progress-fill" id="topProgressBar"></div></div>
 <div class="progress-widget" id="progressWidget" onclick="showProgressModal()" tabindex="0" role="button" aria-label="Progress">
 <div class="progress-widget-header"><span class="progress-widget-title">Прогрес</span><span class="progress-widget-percentage" id="widgetPercentage">0%</span></div>
-<div style="font-size:10px;color:var(--text-muted);margin-bottom:6px">Виконано: <strong id="widgetTasks">0/13</strong></div>
+<div style="font-size:10px;color:var(--text-muted);margin-bottom:6px">Виконано: <strong id="widgetTasks">0/12</strong></div>
 <div class="progress-widget-mini-map" id="widgetMiniMap"></div>
 </div>
 <div class="toast-container" id="toastContainer"></div>
@@ -289,7 +289,6 @@ body{font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;background
 </div>
 </div>
 </header>
-
 <!-- ГОЛОВНА -->
 <main class="container hidden" id="mainPage">
 <div class="hero-unified">
@@ -323,14 +322,13 @@ body{font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;background
 </div>
 <div class="tip-card">💡 <strong>Пам'ятай:</strong> Ми не повинні уникати стресу. Ми повинні навчитися використовувати його. (Ганс Сельє)</div>
 </main>
-
 <!-- КРОК 1 -->
 <main class="container hidden" id="step1Page">
 <div class="step-header"><h2 class="step-title">🎯 Крок 1. Стартове завдання</h2></div>
 <section class="card">
 <div style="background:linear-gradient(135deg,#fef3c7,#fde68a);border:2px solid #fbbf24;border-radius:12px;padding:16px;margin-bottom:24px">
 <strong style="color:#92400e;font-size:16px;display:block;margin-bottom:8px">📌 Ситуація:</strong>
-<p>Уявіть ситуацію. Ви їдете на важливий для себе захід, але транспорт зупиняється на мосту через аварію. Ви розумієте, що запізнюєтеся, але вийти з транспорту неможливо, зв'язок працює погано. Що б ви відчули в такій ситуації?</p>
+<p>Карина їде на важливий для себе захід, але транспорт зупиняється на мосту через аварію. Вона розуміє, що запізнюється, але вийти з транспорту неможливо, зв'язок працює погано. Що відчуває Карина в цій ситуації?</p>
 </div>
 <div class="situation-layout">
 <div class="situation-illustration-left">
@@ -350,7 +348,6 @@ body{font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;background
 </div>
 </section>
 </main>
-
 <!-- КРОК 2 -->
 <main class="container hidden" id="step2Page">
 <div class="step-header"><div class="step-header-top"><h2 class="step-title">📚 Крок 2. Що таке стрес?</h2><span class="step-badge">3 завдання</span></div></div>
@@ -372,7 +369,6 @@ body{font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;background
 </div>
 </div>
 <div class="key-point">💡 <strong>Важливо!</strong> Стрес є природною реакцією організму на будь-які зміни та небезпеку. Однак тривалий стрес шкодить здоров'ю.</div>
-
 <h3 style="margin:24px 0 16px;color:var(--primary)">📊 Вплив стресу на здоров'я</h3>
 <div class="stress-levels-grid">
 <div class="stress-level-card emotional"><h5>💬 ЕМОЦІЙНИЙ РІВЕНЬ</h5><ul><li>Дратівливість</li><li>Тривожність</li><li>Страх</li><li>Емоційне виснаження</li><li>Посилені або ослаблені емоційні реакції</li></ul></div>
@@ -381,39 +377,33 @@ body{font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;background
 <div class="stress-level-card behavioral"><h5>👣 ПОВЕДІНКОВИЙ РІВЕНЬ</h5><ul><li>Зниження працездатності</li><li>Уникнення спілкування</li><li>Прокрастинація</li><li>Поява нездорових звичок</li></ul></div>
 </div>
 <div class="key-point">💡 <strong>Важливо!</strong> Усі компоненти здоров'я взаємопов'язані. Вплив стресу на одному рівні може позначатися на інших рівнях.</div>
-
 <div class="navigation"><button class="btn btn-secondary" onclick="goToMainPage()">← До змісту</button><button class="btn btn-primary" onclick="showS2('s2t1')">Далі: Завдання 1 →</button></div>
 </section>
-
 <section class="card hidden" id="s2t1">
 <h2>📝 Завдання 1. Визнач види стресу</h2>
-<div class="feedback feedback-warning mb-24"><strong>📌 Інструкція:</strong> Обери всі характеристики, що описують еустрес (корисний стрес).</div>
+<div class="feedback feedback-warning mb-24"><strong>📌 Інструкція:</strong> Обери всі характеристики, що описують еустрес.</div>
 <div class="task-options" id="s2t1o">
 <div class="option" data-correct="true" onclick="tog(this)" tabindex="0" role="button" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();this.click();}"><div class="option-checkbox"></div><div class="option-text"><div class="option-label">⚡ Короткочасний</div></div></div>
 <div class="option" data-correct="true" onclick="tog(this)" tabindex="0" role="button" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();this.click();}"><div class="option-checkbox"></div><div class="option-text"><div class="option-label">💪 Мобілізує сили організму</div></div></div>
 <div class="option" data-correct="false" onclick="tog(this)" tabindex="0" role="button" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();this.click();}"><div class="option-checkbox"></div><div class="option-text"><div class="option-label">😰 Виснажує організм</div></div></div>
-<div class="option" data-correct="true" onclick="tog(this)" tabindex="0" role="button" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();this.click();}"><div class="option-checkbox"></div><div class="option-text"><div class="option-label">🎯 Допомагає зібратися перед виступом</div></div></div>
+<div class="option" data-correct="true" onclick="tog(this)" tabindex="0" role="button" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();this.click();}"><div class="option-checkbox"></div><div class="option-text"><div class="option-label">🎯 Допомагає зібратися в стресовій ситуації</div></div></div>
 <div class="option" data-correct="false" onclick="tog(this)" tabindex="0" role="button" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();this.click();}"><div class="option-checkbox"></div><div class="option-text"><div class="option-label">📉 Негативно впливає на здоров'я</div></div></div>
 </div>
 <div id="s2t1f" class="feedback" style="display:none"></div>
 <div class="navigation"><button class="btn btn-secondary" onclick="showS2('s2Theory')">← Назад</button><button class="btn btn-primary" onclick="chkMulti('s2t1o','s2t1f',3,'step2_task1')">✓ Перевірити</button><button class="btn btn-success" onclick="showS2('s2t2')">Далі →</button></div>
 </section>
-
 <section class="card hidden" id="s2t2">
 <h2>🔄 Завдання 2. Розташуй у правильному порядку</h2>
 <div class="feedback feedback-warning mb-24">
-  <strong>📌 Інструкція:</strong> Розташуй етапи стресової реакції у правильній послідовності (від 1 до 3).<br><br>
-  
-  <strong>💻 На комп'ютері:</strong> перетягни картки мишею у потрібні слоти.<br>
-  
-  <strong>📱 На телефоні/планшеті:</strong> 
-  <ol style="margin:8px 0 0 20px;padding:0;">
-    <li>Натисни на картку — вона виділиться жовтою рамкою</li>
-    <li>Натисни на слот (порожнє місце) — картка переміститься туди</li>
-    <li>Повторюй, доки не розмістиш усі картки</li>
-  </ol>
-  
-  <em style="color:#92400e;margin-top:8px;display:block">💡 Порада: Якщо потрібно перемістити картку назад — просто натисни на неї, а потім на інший слот.</em>
+<strong>📌 Інструкція:</strong> Розташуй етапи стресової реакції у правильній послідовності (від 1 до 3).<br><br>
+<strong>💻 На комп'ютері:</strong> перетягни картки мишею у потрібні слоти.<br>
+<strong>📱 На телефоні/планшеті:</strong>
+<ol style="margin:8px 0 0 20px;padding:0;">
+<li>Натисни на картку — вона виділиться жовтою рамкою</li>
+<li>Натисни на слот (порожнє місце) — картка переміститься туди</li>
+<li>Повторюй, доки не розмістиш усі картки</li>
+</ol>
+<em style="color:#92400e;margin-top:8px;display:block">💡 Порада: Якщо потрібно перемістити картку назад — просто натисни на неї, а потім на інший слот.</em>
 </div><div class="dnd-container">
 <div class="dnd-bank"><h4>🔄 Етапи стресової реакції</h4><div id="stressBank"></div><button class="dnd-reset-btn" onclick="resetStress()">🔄 Перемішати</button></div>
 <div class="dnd-target"><h4>✅ Правильний порядок</h4><div id="stressTarget">
@@ -425,7 +415,6 @@ body{font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;background
 <div id="s2t2f" class="feedback" style="display:none"></div>
 <div class="navigation"><button class="btn btn-secondary" onclick="showS2('s2t1')">← Назад</button><button class="btn btn-primary" onclick="chkStress()">✓ Перевірити</button><button class="btn btn-success" onclick="showS2('s2t3')">Далі →</button></div>
 </section>
-
 <section class="card hidden" id="s2t3">
 <h2>📝 Завдання 3. Ситуація Олександра</h2>
 <div class="feedback feedback-warning mb-24"><strong>📌 Ситуація:</strong> У 2021 році в Мелітополі 17-річний Олександр Оганьян їхав у маршрутці, коли водієві раптово стало зле за кермом. Транспорт виїхав на зустрічну смугу. Олександр швидко підбіг до водія, спрямував маршрутку на узбіччя та зупинив її. Хлопець розповідав, що діяв майже автоматично, не маючи часу на довгі роздуми. Який вид стресу допоміг Олександру?</div>
@@ -435,28 +424,25 @@ body{font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;background
 </div>
 <div class="situation-content-right">
 <div class="task-options" id="s2t3">
-<div class="option" data-correct="true" onclick="sel(this,'s2t3')" tabindex="0" role="button" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();this.click();}"><div class="option-radio"></div><div class="option-text"><div class="option-label">⚡ Еустрес — мобілізував сили для швидкої дії в критичній ситуації</div></div></div>
-<div class="option" data-correct="false" onclick="sel(this,'s2t3')" tabindex="0" role="button" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();this.click();}"><div class="option-radio"></div><div class="option-text"><div class="option-label">😰 Дистрес — паралізував і завадив діяти</div></div></div>
+<div class="option" data-correct="true" onclick="sel(this,'s2t3')" tabindex="0" role="button" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();this.click();}"><div class="option-radio"></div><div class="option-text"><div class="option-label">⚡ Еустрес</div></div></div>
+<div class="option" data-correct="false" onclick="sel(this,'s2t3')" tabindex="0" role="button" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();this.click();}"><div class="option-radio"></div><div class="option-text"><div class="option-label">😰 Дистрес</div></div></div>
 <div class="option" data-correct="false" onclick="sel(this,'s2t3')" tabindex="0" role="button" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();this.click();}"><div class="option-radio"></div><div class="option-text"><div class="option-label">😐 Стрес не вплинув на ситуацію</div></div></div>
 </div></div></div>
 <div id="s2t3f" class="feedback" style="display:none"></div>
 <div class="navigation"><button class="btn btn-secondary" onclick="showS2('s2t2')">← Назад</button><button class="btn btn-primary" onclick="chk('s2t3','step2_task3')">✓ Перевірити</button><button class="btn btn-success" onclick="goToStep(3)">Далі: Крок 3 →</button></div>
 </section>
 </main>
-
 <!-- КРОК 3 -->
 <main class="container hidden" id="step3Page">
 <div class="step-header"><div class="step-header-top"><h2 class="step-title">🔄 Крок 3. Замкнене коло стресу</h2><span class="step-badge">3 завдання</span></div></div>
 <section class="card" id="s3Theory">
 <h2>📖 Теоретичний блок</h2>
-
 <h3 style="margin:20px 0 16px;color:var(--primary)">🔄 Ефект самопідтримки стресу</h3>
 <div class="theory-compact">
 <h4>🔄 ЗАМКНЕНЕ КОЛО СТРЕСУ</h4>
 <p>Емоційне напруження під час стресу поступово впливає на думки, поведінку й фізичний стан людини. Через це виникає замкнене коло, у якому стрес посилює сам себе.</p>
 <p><strong>Водночас це коло можна розірвати,</strong> вплинувши на один з рівнів здоров'я людини.</p>
 </div>
-
 <div class="cycle-diagram">
 <h3 style="text-align:center;color:var(--primary);margin-bottom:16px">🔄 ЗАМКНЕНЕ КОЛО СТРЕСУ</h3>
 <div class="cycle-steps">
@@ -466,15 +452,12 @@ body{font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;background
 <div class="cycle-step"><div class="cycle-step-number">4</div><div class="cycle-step-title">Поведінковий рівень</div><div class="cycle-step-desc">Сварки, ізоляція</div></div>
 </div>
 </div>
-
 <div class="key-point">💡 <strong>Щоб розірвати коло стресу,</strong> інколи достатньо покращити щось лише на одному рівні. Це поступово відновить баланс.</div>
-
 <h3 style="margin:24px 0 16px;color:var(--primary)">🎯 Коло контролю</h3>
 <div class="theory-compact">
 <h4>🎯 «КОЛО КОНТРОЛЮ»</h4>
 <p>Часто люди потрапляють в коло стресу через події, які не можуть контролювати. Тому важливо розуміти, на що ми можемо вплинути, а що від нас не залежить.</p>
 </div>
-
 <div class="circle-control">
 <div class="circle-inside">
 <h4>✅ МОЖУ КОНТРОЛЮВАТИ</h4>
@@ -495,12 +478,9 @@ body{font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;background
 </ul>
 </div>
 </div>
-
 <div class="key-point">💡 <strong>Важливо!</strong> Зосереджуйся на тому, що ти можеш контролювати. Це допоможе зменшити стрес.</div>
-
 <div class="navigation"><button class="btn btn-secondary" onclick="goToMainPage()">← До змісту</button><button class="btn btn-primary" onclick="showS3('s3t1')">Далі: Завдання 1 →</button></div>
 </section>
-
 <section class="card hidden" id="s3t1">
 <h2>🔗 Завдання 1. Визнач рівень впливу стресу</h2>
 <div class="feedback feedback-warning mb-24"><strong>📌 Інструкція:</strong> З'єднай симптом із відповідним рівнем впливу стресу.</div>
@@ -513,12 +493,10 @@ body{font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;background
 <div id="s3t1f" class="feedback" style="display:none"></div>
 <div class="navigation"><button class="btn btn-secondary" onclick="showS3('s3Theory')">← Назад</button><button class="btn btn-primary" onclick="chkMatching()">✓ Перевірити</button><button class="btn btn-success" onclick="showS3('s3t2')">Далі →</button></div>
 </section>
-
 <section class="card hidden" id="s3t2">
 <h2>💡 Завдання 2. Ситуація Ясі: як розірвати коло стресу?</h2>
 <div class="feedback feedback-warning mb-24"><strong>📌 Ситуація:</strong> Батьки сказали Ясі, що змушені переїхати в інше місто. Дівчина спочатку розізлилась, а потім її наповнила тривога. Ясю не відпускають нав'язливі думки: «Друзі швидко мене забудуть». Через постійне напруження вона почала погано спати, відчувати втому та головний біль. Яся починає сваритися з батьками з будь-якої причини.</div>
-<p style="margin:12px 0;color:var(--text-muted);font-style:italic">📌 <strong>Інструкція:</strong> Розкрий кожне питання та обери правильну відповідь, щоб зрозуміти, як Яся може розірвати замкнене коло стресу на кожному рівні.</p>
-
+<p style="margin:12px 0;color:var(--text-muted);font-style:italic">📌 <strong>Інструкція:</strong> Розкрий кожне питання та обери одну правильну відповідь, щоб зрозуміти, як Яся може розірвати замкнене коло стресу на кожному рівні.</p>
 <div class="accordion-item">
 <div class="accordion-header" onclick="toggleAccordion(this)">
 <span>📋 Питання 1: Що Яся могла б зробити на емоційному рівні?</span>
@@ -528,14 +506,13 @@ body{font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;background
 <div class="accordion-body">
 <div class="task-options" id="s3t2q1">
 <div class="option" data-correct="true" onclick="selAcc(this,'s3t2q1','q1')" tabindex="0"><div class="option-radio"></div><div class="option-text"><div class="option-label">💬 Ділитися з батьками своїми переживаннями</div></div></div>
-<div class="option" data-correct="true" onclick="selAcc(this,'s3t2q1','q1')" tabindex="0"><div class="option-radio"></div><div class="option-text"><div class="option-label">🧘 Застосувати техніки релаксації</div></div></div>
+<div class="option" data-correct="false" onclick="selAcc(this,'s3t2q1','q1')" tabindex="0"><div class="option-radio"></div><div class="option-text"><div class="option-label">🙈 Приховувати свої почуття та робити вигляд, що все добре</div></div></div>
 <div class="option" data-correct="false" onclick="selAcc(this,'s3t2q1','q1')" tabindex="0"><div class="option-radio"></div><div class="option-text"><div class="option-label">😠 Ще більше дратуватися</div></div></div>
 </div>
 <div id="s3t2q1f" class="feedback" style="display:none;margin-top:12px"></div>
 </div>
 </div>
 </div>
-
 <div class="accordion-item">
 <div class="accordion-header" onclick="toggleAccordion(this)">
 <span>📋 Питання 2: Що Яся могла б зробити на когнітивному рівні?</span>
@@ -544,15 +521,14 @@ body{font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;background
 <div class="accordion-content">
 <div class="accordion-body">
 <div class="task-options" id="s3t2q2">
+<div class="option" data-correct="false" onclick="selAcc(this,'s3t2q2','q2')" tabindex="0"><div class="option-radio"></div><div class="option-text"><div class="option-label">😞 Постійно уявляти найгірший розвиток подій</div></div></div>
 <div class="option" data-correct="true" onclick="selAcc(this,'s3t2q2','q2')" tabindex="0"><div class="option-radio"></div><div class="option-text"><div class="option-label">💭 Визнати, що вона не може змінити ситуацію</div></div></div>
-<div class="option" data-correct="true" onclick="selAcc(this,'s3t2q2','q2')" tabindex="0"><div class="option-radio"></div><div class="option-text"><div class="option-label">🎯 Налаштуватися на нові знайомства</div></div></div>
-<div class="option" data-correct="false" onclick="selAcc(this,'s3t2q2','q2')" tabindex="0"><div class="option-radio"></div><div class="option-text"><div class="option-label">😞 Думати тільки про погане</div></div></div>
+<div class="option" data-correct="false" onclick="selAcc(this,'s3t2q2','q2')" tabindex="0"><div class="option-radio"></div><div class="option-text"><div class="option-label">🚫 Повністю ігнорувати свої думки та переживання</div></div></div>
 </div>
 <div id="s3t2q2f" class="feedback" style="display:none;margin-top:12px"></div>
 </div>
 </div>
 </div>
-
 <div class="accordion-item">
 <div class="accordion-header" onclick="toggleAccordion(this)">
 <span>📋 Питання 3: Що Яся могла б зробити на поведінковому рівні?</span>
@@ -562,14 +538,13 @@ body{font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;background
 <div class="accordion-body">
 <div class="task-options" id="s3t2q3">
 <div class="option" data-correct="true" onclick="selAcc(this,'s3t2q3','q3')" tabindex="0"><div class="option-radio"></div><div class="option-text"><div class="option-label">👥 Частіше спілкуватися з друзями</div></div></div>
-<div class="option" data-correct="true" onclick="selAcc(this,'s3t2q3','q3')" tabindex="0"><div class="option-radio"></div><div class="option-text"><div class="option-label">🤝 Допомагати батькам готуватися до переїзду</div></div></div>
-<div class="option" data-correct="false" onclick="selAcc(this,'s3t2q3','q3')" tabindex="0"><div class="option-radio"></div><div class="option-text"><div class="option-label">😡 Сваритися з усіма</div></div></div>
+<div class="option" data-correct="false" onclick="selAcc(this,'s3t2q3','q3')" tabindex="0"><div class="option-radio"></div><div class="option-text"><div class="option-label">🚪 Уникати друзів і припинити з ними спілкуванняу</div></div></div>
+<div class="option" data-correct="false" onclick="selAcc(this,'s3t2q3','q3')" tabindex="0"><div class="option-radio"></div><div class="option-text"><div class="option-label">😡 Сваритися з близькими через кожну дрібницю</div></div></div>
 </div>
 <div id="s3t2q3f" class="feedback" style="display:none;margin-top:12px"></div>
 </div>
 </div>
 </div>
-
 <div class="accordion-item">
 <div class="accordion-header" onclick="toggleAccordion(this)">
 <span>📋 Питання 4: Що Яся могла б зробити на фізичному рівні?</span>
@@ -578,19 +553,17 @@ body{font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;background
 <div class="accordion-content">
 <div class="accordion-body">
 <div class="task-options" id="s3t2q4">
+<div class="option" data-correct="false" onclick="selAcc(this,'s3t2q4','q4')" tabindex="0"><div class="option-radio"></div><div class="option-text"><div class="option-label">☕ Пити багато кави, щоб не відчувати втомун</div></div></div>
 <div class="option" data-correct="true" onclick="selAcc(this,'s3t2q4','q4')" tabindex="0"><div class="option-radio"></div><div class="option-text"><div class="option-label">🚶 Гуляти щовечора на свіжому повітрі</div></div></div>
-<div class="option" data-correct="true" onclick="selAcc(this,'s3t2q4','q4')" tabindex="0"><div class="option-radio"></div><div class="option-text"><div class="option-label">😴 Дбати про повноцінний сон</div></div></div>
-<div class="option" data-correct="false" onclick="selAcc(this,'s3t2q4','q4')" tabindex="0"><div class="option-radio"></div><div class="option-text"><div class="option-label">☕ Пити багато кави</div></div></div>
+<div class="option" data-correct="false" onclick="selAcc(this,'s3t2q4','q4')" tabindex="0"><div class="option-radio"></div><div class="option-text"><div class="option-label">📱 Проводити всю ніч у телефоні, щоб відволіктися</div></div></div>
 </div>
 <div id="s3t2q4f" class="feedback" style="display:none;margin-top:12px"></div>
 </div>
 </div>
 </div>
-
 <div id="s3t2f" class="feedback" style="display:none"></div>
 <div class="navigation"><button class="btn btn-secondary" onclick="showS3('s3t1')">← Назад</button><button class="btn btn-primary" onclick="chkAccordion('s3t2')">✓ Завершити</button><button class="btn btn-success" onclick="showS3('s3t3')">Далі →</button></div>
 </section>
-
 <section class="card hidden" id="s3t3">
 <h2>🎯 Завдання 3. Заповни пропуски: Коло контролю</h2>
 <div class="feedback feedback-warning mb-24"><strong>📌 Інструкція:</strong> Обери правильні слова з випадаючих списків, щоб заповнити пропуски у тексті про коло контролю.</div>
@@ -612,7 +585,6 @@ body{font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;background
 <div class="navigation"><button class="btn btn-secondary" onclick="showS3('s3t2')">← Назад</button><button class="btn btn-primary" onclick="chkFillBlanks()">✓ Перевірити</button><button class="btn btn-success" onclick="goToStep(4)">Далі: Крок 4 →</button></div>
 </section>
 </main>
-
 <!-- КРОК 4 -->
 <main class="container hidden" id="step4Page">
 <div class="step-header"><div class="step-header-top"><h2 class="step-title">💪 Крок 4. Підтримка психічного здоров'я</h2><span class="step-badge">4 завдання</span></div></div>
@@ -625,15 +597,12 @@ body{font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;background
 <div class="theory-block block-purple"><h4>🧠 КОГНІТИВНИЙ РІВЕНЬ</h4><ul><li data-icon="✨">Позитивне мислення</li><li data-icon="🎯">Зосереджуватись на тому, що можна контролювати</li><li data-icon="✅">Ставити реалістичні цілі</li><li data-icon="🏆">Помічати свої успіхи</li></ul></div>
 <div class="theory-block block-orange"><h4>👣 ПОВЕДІНКОВИЙ РІВЕНЬ</h4><ul><li data-icon="🔄">Дотримуватися щоденних корисних звичок</li><li data-icon="🆘">Звертатися по допомогу за потреби</li><li data-icon="👥">Спілкуватися з друзями й родиною</li><li data-icon="🎨">Знаходити час для хобі</li></ul></div>
 </div>
-
 <h3 style="margin:24px 0 16px;color:var(--primary)">⚠️ Шкідливі способи подолання стресу:</h3>
 <div class="theory-grid">
 <div class="theory-block block-red"><h4>❌ УНИКАЙ ЦЬОГО!</h4><ul><li data-icon="🍔">Переїдання або відмова від їжі</li><li data-icon="🚫">Ізоляція від близьких і друзів</li><li data-icon="📱">Надмірне використання гаджетів</li><li data-icon="💊">Вживання психоактивних речовин</li></ul></div>
 </div>
-
 <div class="navigation"><button class="btn btn-secondary" onclick="goToMainPage()">← До змісту</button><button class="btn btn-primary" onclick="showS4('s4t1')">Далі: Завдання 1 →</button></div>
 </section>
-
 <section class="card hidden" id="s4t1">
 <h2>⚠️ Завдання 1. Шкідливі способи подолання стресу</h2>
 <div class="feedback feedback-warning mb-24"><strong>📌 Інструкція:</strong> Обери всі шкідливі способи подолання стресу, яких слід уникати.</div>
@@ -647,7 +616,6 @@ body{font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;background
 <div id="s4t1f" class="feedback" style="display:none"></div>
 <div class="navigation"><button class="btn btn-secondary" onclick="showS4('s4Theory')">← Назад</button><button class="btn btn-primary" onclick="chkMulti('s4t1o','s4t1f',4,'step4_task1')">✓ Перевірити</button><button class="btn btn-success" onclick="showS4('s4t2')">Далі →</button></div>
 </section>
-
 <section class="card hidden" id="s4t2">
 <h2>🎯 Завдання 2. Заповни пропуски</h2>
 <div class="feedback feedback-warning mb-24"><strong>📌 Інструкція:</strong> Обери правильні слова з випадаючих списків, щоб заповнити пропуски у тексті про підтримку психічного здоров'я.</div>
@@ -666,7 +634,6 @@ body{font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;background
 <div id="s4t2f" class="feedback" style="display:none"></div>
 <div class="navigation"><button class="btn btn-secondary" onclick="showS4('s4t1')">← Назад</button><button class="btn btn-primary" onclick="chkFillBlanks2()">✓ Перевірити</button><button class="btn btn-success" onclick="showS4('s4t3')">Далі →</button></div>
 </section>
-
 <section class="card hidden" id="s4t3">
 <h2>🎚️ Завдання 3. Оціни свій стан</h2>
 <div class="feedback feedback-warning mb-24"><strong>📌 Інструкція:</strong> Перемісти бігунки, щоб оцінити свій поточний стан (0 — дуже низький, 10 — відмінний).</div>
@@ -677,7 +644,6 @@ body{font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;background
 <div id="s4t3f" class="slider-feedback" style="display:none"></div>
 <div class="navigation"><button class="btn btn-secondary" onclick="showS4('s4t2')">← Назад</button><button class="btn btn-primary" onclick="chkSliders()">✓ Завершити оцінку</button><button class="btn btn-success" onclick="showS4('s4t4')">Далі →</button></div>
 </section>
-
 <section class="card hidden" id="s4t4">
 <h2>💬 Завдання 4. Як підтримати людину в стресі?</h2>
 <div class="feedback feedback-warning mb-24"><strong>📌 Питання:</strong> Що можна сказати людині, яка перебуває в стресі? Обери всі підходящі варіанти.</div>
@@ -692,10 +658,9 @@ body{font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;background
 <div class="navigation"><button class="btn btn-secondary" onclick="showS4('s4t3')">← Назад</button><button class="btn btn-primary" onclick="chkMulti('s4t4o','s4t4f',3,'step4_task4')">✓ Перевірити</button><button class="btn btn-success" onclick="goToStep(5)">Далі: Крок 5 →</button></div>
 </section>
 </main>
-
 <!-- КРОК 5 -->
 <main class="container hidden" id="step5Page">
-<div class="step-header"><div class="step-header-top"><h2 class="step-title">🆘 Крок 5. Коли звернутися за допомогою</h2><span class="step-badge">2 завдання</span></div></div>
+<div class="step-header"><div class="step-header-top"><h2 class="step-title">🆘 Крок 5. Коли звернутися за допомогою</h2><span class="step-badge">1 завдання</span></div></div>
 <section class="card" id="s5Theory">
 <h2>📖 Теоретичний блок</h2>
 <div class="theory-compact">
@@ -712,7 +677,6 @@ body{font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;background
 <div class="key-point">💡 <strong>Важливо!</strong> Якщо симптоми тривають декілька тижнів, посилюються, заважають навчанню й життю — зверніться по допомогу.</div>
 <div class="navigation"><button class="btn btn-secondary" onclick="goToMainPage()">← До змісту</button><button class="btn btn-primary" onclick="showS5('s5t1')">Далі: Завдання 1 →</button></div>
 </section>
-
 <section class="card hidden" id="s5t1">
 <h2>🔍 Завдання 1. Визнач критичні ознаки</h2>
 <div class="feedback feedback-warning mb-24"><strong>📌 Інструкція:</strong> Обери всі ознаки, за яких варто звернутися до фахівця.</div>
@@ -724,53 +688,34 @@ body{font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;background
 <div class="option" data-correct="true" onclick="tog(this)" tabindex="0" role="button" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();this.click();}"><div class="option-checkbox"></div><div class="option-text"><div class="option-label">😰 Постійна тривога заважає жити</div></div></div>
 </div>
 <div id="s5t1f" class="feedback" style="display:none"></div>
-<div class="navigation"><button class="btn btn-secondary" onclick="showS5('s5Theory')">← Назад</button><button class="btn btn-primary" onclick="chkMulti('s5t1o','s5t1f',4,'step5_task1')">✓ Перевірити</button><button class="btn btn-success" onclick="showS5('s5t2')">Далі →</button></div>
-</section>
-
-<section class="card hidden" id="s5t2">
-<h2>💬 Завдання 2. Як попросити про допомогу?</h2>
-<div class="feedback feedback-warning mb-24"><strong>📌 Питання:</strong> Які фрази можна використати, щоб попросити про допомогу? Обери всі підходящі варіанти.</div>
-<div class="task-options" id="s5t2o">
-<div class="option" data-correct="true" onclick="tog(this)" tabindex="0" role="button" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();this.click();}"><div class="option-checkbox"></div><div class="option-text"><div class="option-label">💬 «Мені потрібна допомога. Я не справляюся»</div></div></div>
-<div class="option" data-correct="true" onclick="tog(this)" tabindex="0" role="button" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();this.click();}"><div class="option-checkbox"></div><div class="option-text"><div class="option-label">🗣️ «Можеш вислухати мене? Мені важко»</div></div></div>
-<div class="option" data-correct="false" onclick="tog(this)" tabindex="0" role="button" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();this.click();}"><div class="option-checkbox"></div><div class="option-text"><div class="option-label">🙈 «Усе нормально, не хвилюйся» (коли насправді не нормально)</div></div></div>
-<div class="option" data-correct="true" onclick="tog(this)" tabindex="0" role="button" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();this.click();}"><div class="option-checkbox"></div><div class="option-text"><div class="option-label">💪 «Допоможи знайти психолога»</div></div></div>
-</div>
-<div id="s5t2f" class="feedback" style="display:none"></div>
-<div class="navigation"><button class="btn btn-secondary" onclick="showS5('s5t1')">← Назад</button><button class="btn btn-primary" onclick="chkMulti('s5t2o','s5t2f',3,'step5_task2')">✓ Перевірити</button><button class="btn btn-success" onclick="goToStep(6)">Далі: Крок 6 →</button></div>
+<div class="navigation"><button class="btn btn-secondary" onclick="showS5('s5Theory')">← Назад</button><button class="btn btn-primary" onclick="chkMulti('s5t1o','s5t1f',4,'step5_task1')">✓ Перевірити</button><button class="btn btn-success" onclick="goToStep(6)">Далі: Крок 6 →</button></div>
 </section>
 </main>
-
 <!-- КРОК 6 - РЕСУРСИ -->
 <main class="container hidden" id="step6Page">
 <div class="step-header"><div class="step-header-top"><h2 class="step-title">📱 Крок 6. Джерела онлайн-допомоги</h2></div></div>
 <section class="card">
 <h2>📱 Корисні ресурси для підлітків</h2>
 <div class="feedback feedback-warning mb-24"><strong>ℹ️ Інформація:</strong> Якщо тобі потрібна підтримка, ти можеш звернутися до цих безкоштовних ресурсів.</div>
-
 <div class="resource-card">
 <h4>🤖 Чат-бот «Не дрібниці»</h4>
 <p>Чат-бот психологічної підтримки для підлітків. Анонімно, безкоштовно, доступний 24/7.</p>
 <a href="https://t.me/no_trivia_bot" target="_blank" class="resource-link">Перейти до чат-бота →</a>
 </div>
-
 <div class="resource-card">
 <h4>💙 «Поруч»</h4>
 <p>Безкоштовні консультації для підлітків. Професійні психологи готові вислухати та допомогти.</p>
 <a href="https://shorturl.at/4sO51" target="_blank" class="resource-link">Отримати допомогу →</a>
 </div>
-
 <div class="resource-card">
 <h4>🌟 Teenergizer</h4>
 <p>Об'єднання підлітків та молоді. Психологічні онлайн-консультації.</p>
 <a href="https://is.gd/u5j07e" target="_blank" class="resource-link">Зв'язатися →</a>
 </div>
-
 <div class="key-point">💡 <strong>Пам'ятай:</strong> Звернення по допомогу — це ознака сили, а не слабкості!</div>
 <div class="navigation"><button class="btn btn-secondary" onclick="goToMainPage()">← До змісту</button><button class="btn btn-success" onclick="goToStep(7)">Далі: Самооцінювання →</button></div>
 </section>
 </main>
-
 <!-- КРОК 7 - САМООЦІНЮВАННЯ -->
 <main class="container hidden" id="step7Page">
 <div class="step6-header"><h2>🎉 Вітаємо! Ти завершив(ла) тренажер!</h2><p>Час дізнатися свій рівень</p></div>
@@ -781,7 +726,7 @@ body{font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;background
 <div class="skill-eval"><div class="skill-title">🆘 Я розумію, коли варто звернутися по допомогу до фахівця</div><div class="star-rating" data-skill="4"><span class="star" onclick="rate(4,1)">★</span><span class="star" onclick="rate(4,2)">★</span><span class="star" onclick="rate(4,3)">★</span><span class="star" onclick="rate(4,4)">★</span><span class="star" onclick="rate(4,5)">★</span></div></div>
 </div>
 <div class="stats-grid">
-<div class="stat-card"><div class="stat-value" id="statTasks">0/13</div><div class="stat-label">✅ Виконано</div></div>
+<div class="stat-card"><div class="stat-value" id="statTasks">0/12</div><div class="stat-label">✅ Виконано</div></div>
 <div class="stat-card"><div class="stat-value" id="statCorrect">0</div><div class="stat-label">🎯 Правильних</div></div>
 <div class="stat-card"><div class="stat-value" id="statSteps">0/5</div><div class="stat-label">📍 Кроків</div></div>
 <div class="stat-card"><div class="stat-value" id="statAccuracy">0%</div><div class="stat-label">🎯 Точність</div></div>
@@ -791,13 +736,12 @@ body{font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;background
 <div class="tip-card">💡 <strong>Кожен новий крок відкриває нові можливості.</strong><br>🚀 Продовжуй навчатися!</div>
 <div class="navigation"><button class="btn btn-warning" onclick="resetProgress()">🔄 Пройти ще раз</button><button class="btn btn-primary" onclick="goToMainPage()">🏠 На головну</button></div>
 </main>
-
 <!-- MODALS -->
 <div class="modal-overlay" id="progressModal" role="dialog" aria-modal="true" aria-labelledby="pTitle">
 <div class="modal"><div class="modal-header"><h2 id="pTitle">📊 Мій прогрес</h2><button class="modal-close" onclick="closeModal('progressModal')">✕</button></div>
 <div class="text-center"><div style="font-size:48px;margin-bottom:16px" id="mEmoji">⭐☆☆☆☆</div><h3 style="color:var(--primary);margin-bottom:24px" id="mName">Початківець</h3>
 <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-bottom:20px">
-<div style="background:var(--bg);padding:14px;border-radius:12px"><div style="font-size:24px;font-weight:700;color:var(--accent)" id="mT">0/13</div><div style="font-size:12px;color:var(--text-muted)">Завдань</div></div>
+<div style="background:var(--bg);padding:14px;border-radius:12px"><div style="font-size:24px;font-weight:700;color:var(--accent)" id="mT">0/12</div><div style="font-size:12px;color:var(--text-muted)">Завдань</div></div>
 <div style="background:var(--bg);padding:14px;border-radius:12px"><div style="font-size:24px;font-weight:700;color:var(--success)" id="mC">0</div><div style="font-size:12px;color:var(--text-muted)">Правильних</div></div>
 <div style="background:var(--bg);padding:14px;border-radius:12px"><div style="font-size:24px;font-weight:700;color:var(--warning)" id="mS">0/5</div><div style="font-size:12px;color:var(--text-muted)">Кроків</div></div>
 <div style="background:var(--bg);padding:14px;border-radius:12px"><div style="font-size:24px;font-weight:700;color:var(--primary)" id="mA">0%</div><div style="font-size:12px;color:var(--text-muted)">Точність</div></div>
@@ -812,630 +756,591 @@ body{font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;background
 <div data-icon="🏆" style="padding:10px 0 10px 32px;position:relative"><strong>Прогрес:</strong><br>Натисни на віджет прогресу для перегляду статистики.</div>
 </div>
 <button class="btn btn-primary mt-24" onclick="closeModal('helpModal')" style="width:100%">Зрозуміло!</button></div></div>
-
 <script>
-var TOTAL_TASKS = 13;
+var TOTAL_TASKS = 12;
 var ST = {
-  step1: {t:1, c:0, tasks:{task1:0}},
-  step2: {t:3, c:0, tasks:{task1:0, task2:0, task3:0}},
-  step3: {t:3, c:0, tasks:{task1:0, task2:0, task3:0}},
-  step4: {t:4, c:0, tasks:{task1:0, task2:0, task3:0, task4:0}},
-  step5: {t:2, c:0, tasks:{task1:0, task2:0}}
+step1: {t:1, c:0, tasks:{task1:0}},
+step2: {t:3, c:0, tasks:{task1:0, task2:0, task3:0}},
+step3: {t:3, c:0, tasks:{task1:0, task2:0, task3:0}},
+step4: {t:4, c:0, tasks:{task1:0, task2:0, task3:0, task4:0}},
+step5: {t:1, c:0, tasks:{task1:0}}
 };
 var SC = {1:0, 2:0, 3:0, 4:0, 5:0};
 var PT = {c:0, t:TOTAL_TASKS, a:[]};
 var state = {cs:0, sr:[0,0,0,0]};
 var selStress = null;
 var accordionCompleted = {q1:false, q2:false, q3:false, q4:false};
-
 function addC(id) {
-  if (PT.a.indexOf(id) !== -1) return;
-  PT.a.push(id);
-  PT.c++;
-  updST(id);
-  updLive();
-  saveP();
+if (PT.a.indexOf(id) !== -1) return;
+PT.a.push(id);
+PT.c++;
+updST(id);
+updLive();
+saveP();
 }
-
 function updST(id) {
-  var match = id.match(/step(\d+)_(task\d+)/);
-  if (!match) return;
-  var stepNum = parseInt(match[1]);
-  var taskName = match[2];
-  var stepKey = "step" + stepNum;
-  var s = ST[stepKey];
-  if (s && s.tasks.hasOwnProperty(taskName)) {
-    s.tasks[taskName] = 1;
-    s.c = 0;
-    for (var k in s.tasks) { if (s.tasks[k]) s.c++; }
-    if (s.c === s.t && !SC[stepNum]) {
-      SC[stepNum] = 1;
-      showToast("Крок " + stepNum + " завершено!", "🏆");
-    }
-  }
-  updS6();
+var match = id.match(/step(\d+)_(task\d+)/);
+if (!match) return;
+var stepNum = parseInt(match[1]);
+var taskName = match[2];
+var stepKey = "step" + stepNum;
+var s = ST[stepKey];
+if (s && s.tasks.hasOwnProperty(taskName)) {
+s.tasks[taskName] = 1;
+s.c = 0;
+for (var k in s.tasks) { if (s.tasks[k]) s.c++; }
+if (s.c === s.t && !SC[stepNum]) {
+SC[stepNum] = 1;
+showToast("Крок " + stepNum + " завершено!", "🏆");
 }
-
+}
+updS6();
+}
 function updLive() {
-  try {
-    var c = 0;
-    for (var i = 1; i <= 5; i++) c += ST["step" + i].c;
-    var p = Math.min(100, Math.round(c / TOTAL_TASKS * 100));
-    var b = document.getElementById("topProgressBar");
-    if (b) b.style.width = p + "%";
-    var wp = document.getElementById("widgetPercentage");
-    if (wp) wp.textContent = p + "%";
-    var wt = document.getElementById("widgetTasks");
-    if (wt) wt.textContent = c + "/" + TOTAL_TASKS;
-    updateWidgetMiniMap();
-    renderNav();
-    updS6();
-  } catch (err) { console.error("Error in updLive:", err); }
+try {
+var c = 0;
+for (var i = 1; i <= 5; i++) c += ST["step" + i].c;
+var p = Math.min(100, Math.round(c / TOTAL_TASKS * 100));
+var b = document.getElementById("topProgressBar");
+if (b) b.style.width = p + "%";
+var wp = document.getElementById("widgetPercentage");
+if (wp) wp.textContent = p + "%";
+var wt = document.getElementById("widgetTasks");
+if (wt) wt.textContent = c + "/" + TOTAL_TASKS;
+updateWidgetMiniMap();
+renderNav();
+updS6();
+} catch (err) { console.error("Error in updLive:", err); }
 }
-
 function updateWidgetMiniMap() {
-  var wb = document.getElementById("widgetMiniMap");
-  if (!wb) return;
-  wb.innerHTML = "";
-  for (var i = 1; i <= 5; i++) {
-    var dot = document.createElement("div");
-    dot.className = "mini-step";
-    if (SC[i]) dot.classList.add("completed");
-    else if (i === state.cs) dot.classList.add("current");
-    dot.textContent = i;
-    wb.appendChild(dot);
-  }
+var wb = document.getElementById("widgetMiniMap");
+if (!wb) return;
+wb.innerHTML = "";
+for (var i = 1; i <= 5; i++) {
+var dot = document.createElement("div");
+dot.className = "mini-step";
+if (SC[i]) dot.classList.add("completed");
+else if (i === state.cs) dot.classList.add("current");
+dot.textContent = i;
+wb.appendChild(dot);
 }
-
+}
 function saveP() {
-  try {
-    localStorage.setItem("s15v4", JSON.stringify({
-      PT: {c: PT.c, t: TOTAL_TASKS, a: PT.a},
-      ST: ST, SC: SC, state: state
-    }));
-  } catch (err) { console.error("Error saving:", err); }
+try {
+sessionStorage.setItem("s15v5", JSON.stringify({
+PT: {c: PT.c, t: TOTAL_TASKS, a: PT.a},
+ST: ST, SC: SC, state: state
+}));
+} catch (err) { console.error("Error saving:", err); }
 }
-
 function loadP() {
-  try {
-    var s = localStorage.getItem("s15v4");
-    if (s) {
-      var d = JSON.parse(s);
-      if (d.PT) { PT.c = d.PT.c || 0; PT.a = d.PT.a || []; }
-      if (d.ST) {
-        for (var i = 1; i <= 5; i++) {
-          if (d.ST["step" + i]) {
-            ST["step" + i].c = d.ST["step" + i].c || 0;
-            ST["step" + i].tasks = d.ST["step" + i].tasks || ST["step" + i].tasks;
-          }
-        }
-      }
-      if (d.SC) { for (var j = 1; j <= 5; j++) SC[j] = d.SC[j] || 0; }
-      if (d.state) { state.cs = d.state.cs || 0; state.sr = d.state.sr || [0,0,0,0]; }
-    }
-  } catch (err) { console.error("Error loading:", err); }
-  updLive();
-  renderNav();
+try {
+var s = localStorage.getItem("s15v5");
+if (s) {
+var d = JSON.parse(s);
+if (d.PT) { PT.c = d.PT.c || 0; PT.a = d.PT.a || []; }
+if (d.ST) {
+for (var i = 1; i <= 5; i++) {
+if (d.ST["step" + i]) {
+ST["step" + i].c = d.ST["step" + i].c || 0;
+ST["step" + i].tasks = d.ST["step" + i].tasks || ST["step" + i].tasks;
 }
-
+}
+}
+if (d.SC) { for (var j = 1; j <= 5; j++) SC[j] = d.SC[j] || 0; }
+if (d.state) { state.cs = d.state.cs || 0; state.sr = d.state.sr || [0,0,0,0]; }
+}
+} catch (err) { console.error("Error loading:", err); }
+updLive();
+renderNav();
+}
 var steps = [
-  {id:1, icon:"🎯", title:"Стартове завдання", tasks:1},
-  {id:2, icon:"📚", title:"Що таке стрес?", tasks:3},
-  {id:3, icon:"🔄", title:"Замкнене коло", tasks:3},
-  {id:4, icon:"💪", title:"Підтримка здоров'я", tasks:4},
-  {id:5, icon:"🆘", title:"Допомога", tasks:2},
-  {id:6, icon:"📱", title:"Ресурси", tasks:0},
-  {id:7, icon:"🏆", title:"Самооцінювання", tasks:0}
+{id:1, icon:"🎯", title:"Стартове завдання", tasks:1},
+{id:2, icon:"📚", title:"Що таке стрес?", tasks:3},
+{id:3, icon:"🔄", title:"Замкнене коло", tasks:3},
+{id:4, icon:"💪", title:"Підтримка здоров'я", tasks:4},
+{id:5, icon:"🆘", title:"Допомога", tasks:1},
+{id:6, icon:"📱", title:"Ресурси", tasks:0},
+{id:7, icon:"🏆", title:"Самооцінювання", tasks:0}
 ];
-
 function renderNav() {
-  var n = document.getElementById("stepNavigation");
-  if (!n) return;
-  n.innerHTML = "";
-  for (var i = 0; i < steps.length; i++) {
-    var s = steps[i];
-    var d = document.createElement("div");
-    d.className = "step-nav-item";
-    var td = s.tasks > 0 ? ST["step" + s.id].c : 0;
-    var ic = s.tasks > 0 && SC[s.id];
-    if (s.id === 7 && SC[5]) d.classList.add("completed");
-    else if (ic) d.classList.add("completed");
-    else if (i === state.cs - 1) d.classList.add("active");
-    d.innerHTML = '<div class="step-nav-number">' + (ic ? "✓" : (i+1)) + '</div><div class="step-nav-content"><div class="step-nav-title">' + s.icon + " " + s.title + '</div><div class="step-nav-status">' + (s.tasks > 0 ? td + "/" + s.tasks + " завдань" : s.id===6 ? "Інформація" : "Фінал") + '</div></div>';
-    d.setAttribute("tabindex", "0");
-    d.setAttribute("role", "button");
-    (function(idx) {
-      d.onclick = function() { goToStep(idx + 1); };
-      d.onkeydown = function(e) { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); goToStep(idx + 1); } };
-    })(i);
-    n.appendChild(d);
-  }
+var n = document.getElementById("stepNavigation");
+if (!n) return;
+n.innerHTML = "";
+for (var i = 0; i < steps.length; i++) {
+var s = steps[i];
+var d = document.createElement("div");
+d.className = "step-nav-item";
+var td = s.tasks > 0 ? ST["step" + s.id].c : 0;
+var ic = s.tasks > 0 && SC[s.id];
+if (s.id === 7 && SC[5]) d.classList.add("completed");
+else if (ic) d.classList.add("completed");
+else if (i === state.cs - 1) d.classList.add("active");
+d.innerHTML = '<div class="step-nav-number">' + (ic ? "✓" : (i+1)) + '</div><div class="step-nav-content"><div class="step-nav-title">' + s.icon + " " + s.title + '</div><div class="step-nav-status">' + (s.tasks > 0 ? td + "/" + s.tasks + " завдань" : s.id===6 ? "Інформація" : "Фінал") + '</div></div>';
+d.setAttribute("tabindex", "0");
+d.setAttribute("role", "button");
+(function(idx) {
+d.onclick = function() { goToStep(idx + 1); };
+d.onkeydown = function(e) { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); goToStep(idx + 1); } };
+})(i);
+n.appendChild(d);
 }
-
+}
 function updS6() {
-  var c = 0;
-  for (var i = 1; i <= 5; i++) c += ST["step" + i].c;
-  var p = Math.min(100, Math.round(c / TOTAL_TASKS * 100));
-  var ac = PT.t > 0 ? Math.round(PT.c / PT.t * 100) : 0;
-  var cs = 0;
-  for (var j = 1; j <= 5; j++) { if (SC[j]) cs++; }
-  var e = function(id, v) { var el = document.getElementById(id); if (el) el.textContent = v; };
-  e("statTasks", c + "/" + TOTAL_TASKS);
-  e("statCorrect", PT.c);
-  e("statSteps", cs + "/5");
-  e("statAccuracy", ac + "%");
-  var ci = document.getElementById("progressCircle");
-  if (ci) ci.style.background = "conic-gradient(var(--success) " + p + "%,var(--bg) " + p + "%)";
-  var cp = document.getElementById("circlePercentage");
-  if (cp) cp.textContent = p + "%";
-  var l = "Початківець", em = "⭐☆☆☆☆";
-  if (p >= 76) { l = "Експерт зі стресостійкості"; em = "⭐⭐⭐⭐⭐"; }
-  else if (p >= 51) { l = "Досвідчений"; em = "⭐⭐⭐☆☆"; }
-  else if (p >= 26) { l = "Учень"; em = "⭐⭐☆☆☆"; }
-  e("finalLevelTitle", l);
-  e("finalLevelDesc", em);
-  for (var k = 0; k < state.sr.length; k++) { if (state.sr[k] > 0) rate(k + 1, state.sr[k]); }
+var c = 0;
+for (var i = 1; i <= 5; i++) c += ST["step" + i].c;
+var p = Math.min(100, Math.round(c / TOTAL_TASKS * 100));
+var ac = PT.t > 0 ? Math.round(PT.c / PT.t * 100) : 0;
+var cs = 0;
+for (var j = 1; j <= 5; j++) { if (SC[j]) cs++; }
+var e = function(id, v) { var el = document.getElementById(id); if (el) el.textContent = v; };
+e("statTasks", c + "/" + TOTAL_TASKS);
+e("statCorrect", PT.c);
+e("statSteps", cs + "/5");
+e("statAccuracy", ac + "%");
+var ci = document.getElementById("progressCircle");
+if (ci) ci.style.background = "conic-gradient(var(--success) " + p + "%,var(--bg) " + p + "%)";
+var cp = document.getElementById("circlePercentage");
+if (cp) cp.textContent = p + "%";
+var l = "Початківець", em = "⭐☆☆☆☆";
+if (p >= 76) { l = "Експерт зі стресостійкості"; em = "⭐⭐⭐⭐⭐"; }
+else if (p >= 51) { l = "Досвідчений"; em = "⭐⭐⭐☆☆"; }
+else if (p >= 26) { l = "Учень"; em = "⭐⭐☆☆☆"; }
+e("finalLevelTitle", l);
+e("finalLevelDesc", em);
+for (var k = 0; k < state.sr.length; k++) { if (state.sr[k] > 0) rate(k + 1, state.sr[k]); }
 }
-
 function hideAll() {
-  var pages = ["mainPage","step1Page","step2Page","step3Page","step4Page","step5Page","step6Page","step7Page"];
-  for (var i = 0; i < pages.length; i++) {
-    var el = document.getElementById(pages[i]);
-    if (el) el.classList.add("hidden");
-  }
+var pages = ["mainPage","step1Page","step2Page","step3Page","step4Page","step5Page","step6Page","step7Page"];
+for (var i = 0; i < pages.length; i++) {
+var el = document.getElementById(pages[i]);
+if (el) el.classList.add("hidden");
 }
-
+}
 function goToMainPage() {
-  hideAll();
-  document.getElementById("mainPage").classList.remove("hidden");
-  document.getElementById("headerTitle").textContent = "⚡§ 15. Стрес і його вплив на здоров'я людини";
-  state.cs = 0;
-  saveP();
-  window.scrollTo({top: 0, behavior: "smooth"});
+hideAll();
+document.getElementById("mainPage").classList.remove("hidden");
+document.getElementById("headerTitle").textContent = "⚡§ 15. Стрес і його вплив на здоров'я людини";
+state.cs = 0;
+saveP();
+window.scrollTo({top: 0, behavior: "smooth"});
 }
-
 function goToStep(n) {
-  hideAll();
-  var pages = {1:"step1Page",2:"step2Page",3:"step3Page",4:"step4Page",5:"step5Page",6:"step6Page",7:"step7Page"};
-  var el = document.getElementById(pages[n]);
-  if (el) {
-    el.classList.remove("hidden");
-    state.cs = n;
-    if (n === 2) showS2("s2Theory");
-    if (n === 3) showS3("s3Theory");
-    if (n === 4) showS4("s4Theory");
-    if (n === 5) showS5("s5Theory");
-    if (n === 7) updS6();
-    saveP();
-    window.scrollTo({top: 0, behavior: "smooth"});
-  }
+hideAll();
+var pages = {1:"step1Page",2:"step2Page",3:"step3Page",4:"step4Page",5:"step5Page",6:"step6Page",7:"step7Page"};
+var el = document.getElementById(pages[n]);
+if (el) {
+el.classList.remove("hidden");
+state.cs = n;
+if (n === 2) showS2("s2Theory");
+if (n === 3) showS3("s3Theory");
+if (n === 4) showS4("s4Theory");
+if (n === 5) showS5("s5Theory");
+if (n === 7) updS6();
+saveP();
+window.scrollTo({top: 0, behavior: "smooth"});
 }
-
+}
 function showS2(id) {
-  var ids = ["s2Theory","s2t1","s2t2","s2t3"];
-  for (var i = 0; i < ids.length; i++) { var e = document.getElementById(ids[i]); if (e) e.classList.add("hidden"); }
-  document.getElementById(id).classList.remove("hidden");
-  if (id === "s2t2") initStress();
-  window.scrollTo({top: 0, behavior: "smooth"});
+var ids = ["s2Theory","s2t1","s2t2","s2t3"];
+for (var i = 0; i < ids.length; i++) { var e = document.getElementById(ids[i]); if (e) e.classList.add("hidden"); }
+document.getElementById(id).classList.remove("hidden");
+if (id === "s2t2") initStress();
+window.scrollTo({top: 0, behavior: "smooth"});
 }
 function showS3(id) {
-  var ids = ["s3Theory","s3t1","s3t2","s3t3"];
-  for (var i = 0; i < ids.length; i++) { var e = document.getElementById(ids[i]); if (e) e.classList.add("hidden"); }
-  document.getElementById(id).classList.remove("hidden");
-  window.scrollTo({top: 0, behavior: "smooth"});
+var ids = ["s3Theory","s3t1","s3t2","s3t3"];
+for (var i = 0; i < ids.length; i++) { var e = document.getElementById(ids[i]); if (e) e.classList.add("hidden"); }
+document.getElementById(id).classList.remove("hidden");
+window.scrollTo({top: 0, behavior: "smooth"});
 }
 function showS4(id) {
-  var ids = ["s4Theory","s4t1","s4t2","s4t3","s4t4"];
-  for (var i = 0; i < ids.length; i++) { var e = document.getElementById(ids[i]); if (e) e.classList.add("hidden"); }
-  document.getElementById(id).classList.remove("hidden");
-  window.scrollTo({top: 0, behavior: "smooth"});
+var ids = ["s4Theory","s4t1","s4t2","s4t3","s4t4"];
+for (var i = 0; i < ids.length; i++) { var e = document.getElementById(ids[i]); if (e) e.classList.add("hidden"); }
+document.getElementById(id).classList.remove("hidden");
+window.scrollTo({top: 0, behavior: "smooth"});
 }
 function showS5(id) {
-  var ids = ["s5Theory","s5t1","s5t2"];
-  for (var i = 0; i < ids.length; i++) { var e = document.getElementById(ids[i]); if (e) e.classList.add("hidden"); }
-  document.getElementById(id).classList.remove("hidden");
-  window.scrollTo({top: 0, behavior: "smooth"});
+var ids = ["s5Theory","s5t1"];
+for (var i = 0; i < ids.length; i++) { var e = document.getElementById(ids[i]); if (e) e.classList.add("hidden"); }
+document.getElementById(id).classList.remove("hidden");
+window.scrollTo({top: 0, behavior: "smooth"});
 }
-
 function sel(el, gid) {
-  if (el.classList.contains("disabled")) return;
-  var opts = document.querySelectorAll("#" + gid + " .option");
-  for (var i = 0; i < opts.length; i++) opts[i].classList.remove("selected");
-  el.classList.add("selected");
+if (el.classList.contains("disabled")) return;
+var opts = document.querySelectorAll("#" + gid + " .option");
+for (var i = 0; i < opts.length; i++) opts[i].classList.remove("selected");
+el.classList.add("selected");
 }
-
 function selAcc(el, gid, qid) {
-  if (el.classList.contains("disabled")) return;
-  var opts = document.querySelectorAll("#" + gid + " .option");
-  for (var i = 0; i < opts.length; i++) opts[i].classList.remove("selected");
-  el.classList.add("selected");
-  var f = document.getElementById(gid + "f");
-  if (!f) return;
-  f.style.display = "block";
-  if (el.dataset.correct === "true") {
-    el.classList.add("correct");
-    f.className = "feedback feedback-success";
-    f.innerHTML = "<strong>✅ Правильно!</strong>";
-    for (var i = 0; i < opts.length; i++) { opts[i].classList.add("disabled"); if (opts[i].dataset.correct === "true") opts[i].classList.add("correct"); }
-    accordionCompleted[qid] = true;
-  } else {
-    el.classList.add("incorrect");
-    f.className = "feedback feedback-error";
-    f.innerHTML = "<strong>❌ Неправильно.</strong> Спробуй ще раз.";
-  }
+if (el.classList.contains("disabled")) return;
+var opts = document.querySelectorAll("#" + gid + " .option");
+for (var i = 0; i < opts.length; i++) opts[i].classList.remove("selected");
+el.classList.add("selected");
+var f = document.getElementById(gid + "f");
+if (!f) return;
+f.style.display = "block";
+if (el.dataset.correct === "true") {
+el.classList.add("correct");
+f.className = "feedback feedback-success";
+f.innerHTML = "<strong>✅ Правильно!</strong>";
+for (var i = 0; i < opts.length; i++) { opts[i].classList.add("disabled"); }
+accordionCompleted[qid] = true;
+} else {
+el.classList.add("incorrect");
+f.className = "feedback feedback-error";
+f.innerHTML = "<strong>❌ Неправильно.</strong> Спробуй ще раз.";
 }
-
+}
 function tog(el) {
-  if (el.classList.contains("disabled")) return;
-  el.classList.toggle("selected");
+if (el.classList.contains("disabled")) return;
+el.classList.toggle("selected");
 }
-
 function chk(gid, tid) {
-  var s = document.querySelector("#" + gid + " .option.selected");
-  var f = document.getElementById(gid + "f");
-  if (!f) return;
-  f.style.display = "block";
-  if (!s) { f.className = "feedback feedback-warning"; f.innerHTML = "⚠️ Обери варіант відповіді"; return; }
-  if (s.dataset.correct === "true") {
-    s.classList.add("correct");
-    f.className = "feedback feedback-success";
-    f.innerHTML = "<strong>✅ Правильно!</strong>";
-    var opts = document.querySelectorAll("#" + gid + " .option");
-    for (var i = 0; i < opts.length; i++) { opts[i].classList.add("disabled"); if (opts[i].dataset.correct === "true") opts[i].classList.add("correct"); }
-    addC(tid);
-    showToast("Завдання виконано!", "🎉");
-  } else {
-    s.classList.add("incorrect");
-    f.className = "feedback feedback-error";
-    f.innerHTML = "<strong>❌ Неправильно.</strong> Спробуй ще раз.";
-  }
+var s = document.querySelector("#" + gid + " .option.selected");
+var f = document.getElementById(gid + "f");
+if (!f) return;
+f.style.display = "block";
+if (!s) { f.className = "feedback feedback-warning"; f.innerHTML = "⚠️ Обери варіант відповіді"; return; }
+if (s.dataset.correct === "true") {
+s.classList.add("correct");
+f.className = "feedback feedback-success";
+f.innerHTML = "<strong>✅ Правильно!</strong>";
+var opts = document.querySelectorAll("#" + gid + " .option");
+for (var i = 0; i < opts.length; i++) { opts[i].classList.add("disabled"); if (opts[i].dataset.correct === "true") opts[i].classList.add("correct"); }
+addC(tid);
+showToast("Завдання виконано!", "🎉");
+} else {
+s.classList.add("incorrect");
+f.className = "feedback feedback-error";
+f.innerHTML = "<strong>❌ Неправильно.</strong> Спробуй ще раз.";
 }
-
+}
 function chkMulti(gid, fid, need, tid) {
-  var opts = document.querySelectorAll("#" + gid + " .option");
-  var f = document.getElementById(fid);
-  if (!f) return;
-  f.style.display = "block";
-  var selOpts = [];
-  for (var i = 0; i < opts.length; i++) { if (opts[i].classList.contains("selected")) selOpts.push(opts[i]); }
-  if (selOpts.length !== need) {
-    f.className = "feedback feedback-warning";
-    f.innerHTML = "⚠️ Обери <strong>" + need + "</strong> правильні відповіді.";
-    return;
-  }
-  var ok = true;
-  for (var j = 0; j < opts.length; j++) {
-    var sb = opts[j].dataset.correct === "true";
-    var is = opts[j].classList.contains("selected");
-    if (sb && is) opts[j].classList.add("correct");
-    else if (!sb && is) { opts[j].classList.add("incorrect"); ok = false; }
-    else if (sb && !is) ok = false;
-    opts[j].classList.add("disabled");
-  }
-  if (ok) {
-    f.className = "feedback feedback-success";
-    f.innerHTML = "<strong>✅ Правильно!</strong>";
-    addC(tid);
-    showToast("Завдання виконано!", "🎉");
-  } else {
-    f.className = "feedback feedback-error";
-    f.innerHTML = "<strong>❌ Не зовсім.</strong> Спробуй ще раз.";
-    for (var k = 0; k < opts.length; k++) opts[k].classList.remove("correct","incorrect","disabled");
-  }
+var opts = document.querySelectorAll("#" + gid + " .option");
+var f = document.getElementById(fid);
+if (!f) return;
+f.style.display = "block";
+var selOpts = [];
+for (var i = 0; i < opts.length; i++) { if (opts[i].classList.contains("selected")) selOpts.push(opts[i]); }
+if (selOpts.length !== need) {
+f.className = "feedback feedback-warning";
+f.innerHTML = "⚠️ Обери <strong>" + need + "</strong> правильні відповіді.";
+return;
 }
-
+var ok = true;
+for (var j = 0; j < opts.length; j++) {
+var sb = opts[j].dataset.correct === "true";
+var is = opts[j].classList.contains("selected");
+if (sb && is) opts[j].classList.add("correct");
+else if (!sb && is) { opts[j].classList.add("incorrect"); ok = false; }
+else if (sb && !is) ok = false;
+opts[j].classList.add("disabled");
+}
+if (ok) {
+f.className = "feedback feedback-success";
+f.innerHTML = "<strong>✅ Правильно!</strong>";
+addC(tid);
+showToast("Завдання виконано!", "🎉");
+} else {
+f.className = "feedback feedback-error";
+f.innerHTML = "<strong>❌ Не зовсім.</strong> Спробуй ще раз.";
+for (var k = 0; k < opts.length; k++) opts[k].classList.remove("correct","incorrect","disabled");
+}
+}
 var stressData = [
-  {order:1, text:"Стресова подія (затор, іспит, конфлікт)"},
-  {order:2, text:"Реакція організму (тривога, напруження)"},
-  {order:3, text:"Дія або адаптація"}
+{order:1, text:"Стресова подія (затор, іспит, конфлікт)"},
+{order:2, text:"Реакція організму (тривога, напруження)"},
+{order:3, text:"Дія або адаптація"}
 ];
-
 function initStress() {
-  var bank = document.getElementById("stressBank");
-  if (!bank) return;
-  var cards = bank.querySelectorAll(".dnd-card");
-  for (var i = 0; i < cards.length; i++) cards[i].remove();
-  var shuffled = stressData.slice().sort(function() { return Math.random() - 0.5; });
-  for (var j = 0; j < shuffled.length; j++) {
-    var s = shuffled[j];
-    var card = document.createElement("div");
-    card.className = "dnd-card";
-    card.draggable = true;
-    card.dataset.order = s.order;
-    card.innerHTML = '<span class="dnd-card-icon">🔄</span><span class="dnd-card-text">' + s.text + '</span>';
-    card.addEventListener("dragstart", function(ev) { ev.dataTransfer.setData("text","stress"); selStress = this; });
-    setupTouchDrag(card);
-    card.onclick = function() {
-      if (selStress === this) { selStress.style.outline = ""; selStress = null; }
-      else { if (selStress) selStress.style.outline = ""; selStress = this; this.style.outline = "3px solid var(--warning)"; }
-    };
-    bank.appendChild(card);
-  }
-  var slots = document.querySelectorAll(".dnd-slot");
-  for (var k = 0; k < slots.length; k++) {
-    slots[k].classList.remove("filled");
-    var ph = slots[k].querySelector(".dnd-slot-placeholder");
-    if (ph) ph.style.display = "";
-    slots[k].addEventListener("dragover", function(ev) { ev.preventDefault(); this.classList.add("drag-over"); });
-    slots[k].addEventListener("dragleave", function() { this.classList.remove("drag-over"); });
-    slots[k].addEventListener("drop", function(ev) { ev.preventDefault(); this.classList.remove("drag-over"); if (selStress) placeStress(this, selStress); });
-  }
-  var f = document.getElementById("s2t2f");
-  if (f) f.style.display = "none";
+var bank = document.getElementById("stressBank");
+if (!bank) return;
+var cards = bank.querySelectorAll(".dnd-card");
+for (var i = 0; i < cards.length; i++) cards[i].remove();
+var shuffled = stressData.slice().sort(function() { return Math.random() - 0.5; });
+for (var j = 0; j < shuffled.length; j++) {
+var s = shuffled[j];
+var card = document.createElement("div");
+card.className = "dnd-card";
+card.draggable = true;
+card.dataset.order = s.order;
+card.innerHTML = '<span class="dnd-card-icon">🔄</span><span class="dnd-card-text">' + s.text + '</span>';
+card.addEventListener("dragstart", function(ev) { ev.dataTransfer.setData("text","stress"); selStress = this; });
+setupTouchDrag(card);
+card.onclick = function() {
+if (selStress === this) { selStress.style.outline = ""; selStress = null; }
+else { if (selStress) selStress.style.outline = ""; selStress = this; this.style.outline = "3px solid var(--warning)"; }
+};
+bank.appendChild(card);
 }
-
+var slots = document.querySelectorAll(".dnd-slot");
+for (var k = 0; k < slots.length; k++) {
+slots[k].classList.remove("filled");
+var ph = slots[k].querySelector(".dnd-slot-placeholder");
+if (ph) ph.style.display = "";
+slots[k].addEventListener("dragover", function(ev) { ev.preventDefault(); this.classList.add("drag-over"); });
+slots[k].addEventListener("dragleave", function() { this.classList.remove("drag-over"); });
+slots[k].addEventListener("drop", function(ev) { ev.preventDefault(); this.classList.remove("drag-over"); if (selStress) placeStress(this, selStress); });
+}
+var f = document.getElementById("s2t2f");
+if (f) f.style.display = "none";
+}
 function setupTouchDrag(card) {
-  var startX, startY, initialX, initialY;
-  var isDragging = false;
-  card.addEventListener("touchstart", function(e) {
-    isDragging = true;
-    var touch = e.touches[0];
-    startX = touch.clientX;
-    startY = touch.clientY;
-    var rect = card.getBoundingClientRect();
-    initialX = rect.left;
-    initialY = rect.top;
-    card.classList.add("touch-active");
-    card.style.position = "fixed";
-    card.style.left = initialX + "px";
-    card.style.top = initialY + "px";
-    card.style.width = rect.width + "px";
-    selStress = card;
-  }, {passive: true});
-  card.addEventListener("touchmove", function(e) {
-    if (!isDragging) return;
-    e.preventDefault();
-    var touch = e.touches[0];
-    var dx = touch.clientX - startX;
-    var dy = touch.clientY - startY;
-    card.style.left = (initialX + dx) + "px";
-    card.style.top = (initialY + dy) + "px";
-  }, {passive: false});
-  card.addEventListener("touchend", function(e) {
-    if (!isDragging) return;
-    isDragging = false;
-    card.classList.remove("touch-active");
-    card.style.position = "";
-    card.style.left = "";
-    card.style.top = "";
-    card.style.width = "";
-    var touch = e.changedTouches[0];
-    var slots = document.querySelectorAll(".dnd-slot");
-    for (var i = 0; i < slots.length; i++) {
-      var rect = slots[i].getBoundingClientRect();
-      if (touch.clientX >= rect.left && touch.clientX <= rect.right &&
-          touch.clientY >= rect.top && touch.clientY <= rect.bottom) {
-        placeStress(slots[i], card);
-        break;
-      }
-    }
-  });
+var startX, startY, initialX, initialY;
+var isDragging = false;
+card.addEventListener("touchstart", function(e) {
+isDragging = true;
+var touch = e.touches[0];
+startX = touch.clientX;
+startY = touch.clientY;
+var rect = card.getBoundingClientRect();
+initialX = rect.left;
+initialY = rect.top;
+card.classList.add("touch-active");
+card.style.position = "fixed";
+card.style.left = initialX + "px";
+card.style.top = initialY + "px";
+card.style.width = rect.width + "px";
+selStress = card;
+}, {passive: true});
+card.addEventListener("touchmove", function(e) {
+if (!isDragging) return;
+e.preventDefault();
+var touch = e.touches[0];
+var dx = touch.clientX - startX;
+var dy = touch.clientY - startY;
+card.style.left = (initialX + dx) + "px";
+card.style.top = (initialY + dy) + "px";
+}, {passive: false});
+card.addEventListener("touchend", function(e) {
+if (!isDragging) return;
+isDragging = false;
+card.classList.remove("touch-active");
+card.style.position = "";
+card.style.left = "";
+card.style.top = "";
+card.style.width = "";
+var touch = e.changedTouches[0];
+var slots = document.querySelectorAll(".dnd-slot");
+for (var i = 0; i < slots.length; i++) {
+var rect = slots[i].getBoundingClientRect();
+if (touch.clientX >= rect.left && touch.clientX <= rect.right &&
+touch.clientY >= rect.top && touch.clientY <= rect.bottom) {
+placeStress(slots[i], card);
+break;
 }
-
+}
+});
+}
 function dropStressHere(slot) {
-  if (selStress) { placeStress(slot, selStress); selStress.style.outline = ""; selStress = null; }
+if (selStress) { placeStress(slot, selStress); selStress.style.outline = ""; selStress = null; }
 }
-
 function placeStress(slot, card) {
-  if (slot.classList.contains("filled")) {
-    var ex = slot.querySelector(".dnd-card");
-    if (ex) document.getElementById("stressBank").appendChild(ex);
-  }
-  var ph = slot.querySelector(".dnd-slot-placeholder");
-  if (ph) ph.style.display = "none";
-  slot.appendChild(card);
-  slot.classList.add("filled");
-  card.style.outline = "";
+if (slot.classList.contains("filled")) {
+var ex = slot.querySelector(".dnd-card");
+if (ex) document.getElementById("stressBank").appendChild(ex);
 }
-
+var ph = slot.querySelector(".dnd-slot-placeholder");
+if (ph) ph.style.display = "none";
+slot.appendChild(card);
+slot.classList.add("filled");
+card.style.outline = "";
+}
 function resetStress() { initStress(); showToast("Перемішано!", "🔄"); }
-
 function chkStress() {
-  var f = document.getElementById("s2t2f");
-  if (!f) return;
-  f.style.display = "block";
-  var slots = document.querySelectorAll(".dnd-slot");
-  var filled = 0;
-  for (var i = 0; i < slots.length; i++) { if (slots[i].classList.contains("filled")) filled++; }
-  if (filled < 3) { f.className = "feedback feedback-warning"; f.innerHTML = "💡 Розмісти усі 3 картки у слотах!"; return; }
-  var ok = true;
-  for (var j = 0; j < slots.length; j++) {
-    var card = slots[j].querySelector(".dnd-card");
-    if (card && parseInt(card.dataset.order) !== parseInt(slots[j].dataset.pos)) ok = false;
-  }
-  if (ok) {
-    f.className = "feedback feedback-success";
-    f.innerHTML = "<strong>✅ Чудово!</strong> Послідовність правильна!";
-    addC("step2_task2");
-    showToast("Завдання виконано!", "🎉");
-  } else {
-    f.className = "feedback feedback-error";
-    f.innerHTML = "<strong>❌ Не зовсім правильно.</strong> Перевір порядок і спробуй ще раз.";
-  }
+var f = document.getElementById("s2t2f");
+if (!f) return;
+f.style.display = "block";
+var slots = document.querySelectorAll(".dnd-slot");
+var filled = 0;
+for (var i = 0; i < slots.length; i++) { if (slots[i].classList.contains("filled")) filled++; }
+if (filled < 3) { f.className = "feedback feedback-warning"; f.innerHTML = "💡 Розмісти усі 3 картки у слотах!"; return; }
+var ok = true;
+for (var j = 0; j < slots.length; j++) {
+var card = slots[j].querySelector(".dnd-card");
+if (card && parseInt(card.dataset.order) !== parseInt(slots[j].dataset.pos)) ok = false;
 }
-
+if (ok) {
+f.className = "feedback feedback-success";
+f.innerHTML = "<strong>✅ Чудово!</strong> Послідовність правильна!";
+addC("step2_task2");
+showToast("Завдання виконано!", "🎉");
+} else {
+f.className = "feedback feedback-error";
+f.innerHTML = "<strong>❌ Не зовсім правильно.</strong> Перевір порядок і спробуй ще раз.";
+}
+}
 function chkMatching() {
-  var f = document.getElementById("s3t1f");
-  if (!f) return;
-  f.style.display = "block";
-  var answers = {m1:"b", m2:"a", m3:"c", m4:"d"};
-  var ok = 0;
-  for (var id in answers) {
-    var s = document.getElementById(id);
-    s.classList.remove("correct","incorrect");
-    if (s.value === answers[id]) { s.classList.add("correct"); ok++; }
-    else if (s.value) s.classList.add("incorrect");
-  }
-  if (ok === 4) {
-    f.className = "feedback feedback-success";
-    f.innerHTML = "<strong>✅ Чудово!</strong> Усі відповіді правильні!";
-    addC("step3_task1");
-    showToast("Завдання виконано!", "🎉");
-  } else {
-    f.className = "feedback feedback-error";
-    f.innerHTML = "<strong>❌ " + ok + "/4 правильно.</strong> Спробуй ще раз.";
-    setTimeout(function() { var ss = document.querySelectorAll(".matching-select"); for (var i = 0; i < ss.length; i++) ss[i].classList.remove("correct","incorrect"); }, 2000);
-  }
+var f = document.getElementById("s3t1f");
+if (!f) return;
+f.style.display = "block";
+var answers = {m1:"b", m2:"a", m3:"c", m4:"d"};
+var ok = 0;
+for (var id in answers) {
+var s = document.getElementById(id);
+s.classList.remove("correct","incorrect");
+if (s.value === answers[id]) { s.classList.add("correct"); ok++; }
+else if (s.value) s.classList.add("incorrect");
 }
-
+if (ok === 4) {
+f.className = "feedback feedback-success";
+f.innerHTML = "<strong>✅ Чудово!</strong> Усі відповіді правильні!";
+addC("step3_task1");
+showToast("Завдання виконано!", "🎉");
+} else {
+f.className = "feedback feedback-error";
+f.innerHTML = "<strong>❌ " + ok + "/4 правильно.</strong> Спробуй ще раз.";
+setTimeout(function() { var ss = document.querySelectorAll(".matching-select"); for (var i = 0; i < ss.length; i++) ss[i].classList.remove("correct","incorrect"); }, 2000);
+}
+}
 function toggleAccordion(header) {
-  var item = header.parentElement;
-  var isActive = item.classList.contains("active");
-  var items = document.querySelectorAll(".accordion-item");
-  for (var i = 0; i < items.length; i++) items[i].classList.remove("active");
-  if (!isActive) item.classList.add("active");
+var item = header.parentElement;
+var isActive = item.classList.contains("active");
+var items = document.querySelectorAll(".accordion-item");
+for (var i = 0; i < items.length; i++) items[i].classList.remove("active");
+if (!isActive) item.classList.add("active");
 }
-
 function chkAccordion(prefix) {
-  var allCompleted = accordionCompleted.q1 && accordionCompleted.q2 && accordionCompleted.q3 && accordionCompleted.q4;
-  var f = document.getElementById(prefix + "f");
-  if (!f) return;
-  if (allCompleted) {
-    f.className = "feedback feedback-success";
-    f.innerHTML = "<strong>✅ Чудово!</strong> Ти розібрався/лась, як розірвати коло стресу!";
-    addC(prefix + "_task2");
-    showToast("Завдання виконано!", "🎉");
-  } else {
-    f.className = "feedback feedback-warning";
-    f.innerHTML = "💡 Відповідай на всі питання, щоб завершити завдання.";
-  }
+var allCompleted = accordionCompleted.q1 && accordionCompleted.q2 && accordionCompleted.q3 && accordionCompleted.q4;
+var f = document.getElementById(prefix + "f");
+if (!f) return;
+if (allCompleted) {
+f.className = "feedback feedback-success";
+f.innerHTML = "<strong>✅ Чудово!</strong> Ти розібрався/лась, як розірвати коло стресу!";
+addC(prefix + "_task2");
+showToast("Завдання виконано!", "🎉");
+} else {
+f.className = "feedback feedback-warning";
+f.innerHTML = "💡 Відповідай на всі питання, щоб завершити завдання.";
 }
-
+}
 function chkFillBlanks() {
-  var f = document.getElementById("s3t3f");
-  if (!f) return;
-  f.style.display = "block";
-  var answers = {fb1:"a", fb2:"a", fb3:"a", fb4:"a", fb5:"a"};
-  var ok = 0;
-  for (var id in answers) {
-    var s = document.getElementById(id);
-    s.classList.remove("correct","incorrect");
-    if (s.value === answers[id]) { s.classList.add("correct"); ok++; }
-    else if (s.value) s.classList.add("incorrect");
-  }
-  if (ok === 5) {
-    f.className = "feedback feedback-success";
-    f.innerHTML = "<strong>✅ Чудово!</strong> Усі пропуски заповнено правильно!";
-    addC("step3_task3");
-    showToast("Завдання виконано!", "🎉");
-  } else {
-    f.className = "feedback feedback-error";
-    f.innerHTML = "<strong>❌ " + ok + "/5 правильно.</strong> Зелені — правильні, червоні — ні.";
-  }
+var f = document.getElementById("s3t3f");
+if (!f) return;
+f.style.display = "block";
+var answers = {fb1:"a", fb2:"a", fb3:"a", fb4:"a", fb5:"a"};
+var ok = 0;
+for (var id in answers) {
+var s = document.getElementById(id);
+s.classList.remove("correct","incorrect");
+if (s.value === answers[id]) { s.classList.add("correct"); ok++; }
+else if (s.value) s.classList.add("incorrect");
 }
-
+if (ok === 5) {
+f.className = "feedback feedback-success";
+f.innerHTML = "<strong>✅ Чудово!</strong> Усі пропуски заповнено правильно!";
+addC("step3_task3");
+showToast("Завдання виконано!", "🎉");
+} else {
+f.className = "feedback feedback-error";
+f.innerHTML = "<strong>❌ " + ok + "/5 правильно.</strong> Зелені — правильні, червоні — ні.";
+}
+}
 function chkFillBlanks2() {
-  var f = document.getElementById("s4t2f");
-  if (!f) return;
-  f.style.display = "block";
-  var answers = {fb21:"a", fb22:"b", fb23:"a", fb24:"a"};
-  var ok = 0;
-  for (var id in answers) {
-    var s = document.getElementById(id);
-    s.classList.remove("correct","incorrect");
-    if (s.value === answers[id]) { s.classList.add("correct"); ok++; }
-    else if (s.value) s.classList.add("incorrect");
-  }
-  if (ok === 4) {
-    f.className = "feedback feedback-success";
-    f.innerHTML = "<strong>✅ Чудово!</strong> Усі пропуски заповнено правильно!";
-    addC("step4_task2");
-    showToast("Завдання виконано!", "🎉");
-  } else {
-    f.className = "feedback feedback-error";
-    f.innerHTML = "<strong>❌ " + ok + "/4 правильно.</strong> Зелені — правильні, червоні — ні.";
-  }
+var f = document.getElementById("s4t2f");
+if (!f) return;
+f.style.display = "block";
+var answers = {fb21:"a", fb22:"b", fb23:"a", fb24:"a"};
+var ok = 0;
+for (var id in answers) {
+var s = document.getElementById(id);
+s.classList.remove("correct","incorrect");
+if (s.value === answers[id]) { s.classList.add("correct"); ok++; }
+else if (s.value) s.classList.add("incorrect");
 }
-
+if (ok === 4) {
+f.className = "feedback feedback-success";
+f.innerHTML = "<strong>✅ Чудово!</strong> Усі пропуски заповнено правильно!";
+addC("step4_task2");
+showToast("Завдання виконано!", "🎉");
+} else {
+f.className = "feedback feedback-error";
+f.innerHTML = "<strong>❌ " + ok + "/4 правильно.</strong> Зелені — правильні, червоні — ні.";
+}
+}
 function chkSliders() {
-  var mood = parseInt(document.getElementById("moodV").textContent);
-  var energy = parseInt(document.getElementById("energyV").textContent);
-  var calm = parseInt(document.getElementById("calmV").textContent);
-  var anxiety = parseInt(document.getElementById("anxietyV").textContent);
-  var avg = (mood + energy + calm + (10 - anxiety)) / 4;
-  var f = document.getElementById("s4t3f");
-  if (!f) return;
-  f.style.display = "block";
-  if (avg >= 7) {
-    f.className = "slider-feedback excellent";
-    f.innerHTML = "<strong>✅ Чудово!</strong> Твій стан на високому рівні! Середній бал: " + avg.toFixed(1) + "/10.";
-  } else if (avg >= 5) {
-    f.className = "slider-feedback good";
-    f.innerHTML = "<strong>💡 Добре!</strong> Середній рівень. Спробуй техніки релаксації. Бал: " + avg.toFixed(1) + "/10.";
-  } else {
-    f.className = "slider-feedback needs-improvement";
-    f.innerHTML = "<strong>⚠️ Зверни увагу!</strong> Твій стан потребує підтримки. Поговори з кимось довіреним. Бал: " + avg.toFixed(1) + "/10.";
-  }
-  addC("step4_task3");
-  showToast("Оцінку збережено!", "📊");
+var mood = parseInt(document.getElementById("moodV").textContent);
+var energy = parseInt(document.getElementById("energyV").textContent);
+var calm = parseInt(document.getElementById("calmV").textContent);
+var anxiety = parseInt(document.getElementById("anxietyV").textContent);
+var avg = (mood + energy + calm + (10 - anxiety)) / 4;
+var f = document.getElementById("s4t3f");
+if (!f) return;
+f.style.display = "block";
+if (avg >= 7) {
+f.className = "slider-feedback excellent";
+f.innerHTML = "<strong>✅ Чудово!</strong> Твій стан на високому рівні! Середній бал: " + avg.toFixed(1) + "/10.";
+} else if (avg >= 5) {
+f.className = "slider-feedback good";
+f.innerHTML = "<strong>💡 Добре!</strong> Середній рівень. Спробуй техніки релаксації. Бал: " + avg.toFixed(1) + "/10.";
+} else {
+f.className = "slider-feedback needs-improvement";
+f.innerHTML = "<strong>⚠️ Зверни увагу!</strong> Твій стан потребує підтримки. Поговори з кимось довіреним. Бал: " + avg.toFixed(1) + "/10.";
 }
-
+addC("step4_task3");
+showToast("Оцінку збережено!", "📊");
+}
 function rate(si, r) {
-  state.sr[si - 1] = r;
-  saveP();
-  var c = document.querySelector('.star-rating[data-skill="' + si + '"]');
-  if (!c) return;
-  var stars = c.querySelectorAll(".star");
-  for (var i = 0; i < stars.length; i++) {
-    if (i < r) stars[i].classList.add("active");
-    else stars[i].classList.remove("active");
-  }
+state.sr[si - 1] = r;
+saveP();
+var c = document.querySelector('.star-rating[data-skill="' + si + '"]');
+if (!c) return;
+var stars = c.querySelectorAll(".star");
+for (var i = 0; i < stars.length; i++) {
+if (i < r) stars[i].classList.add("active");
+else stars[i].classList.remove("active");
 }
-
+}
 function resetProgress() {
-  if (confirm("Почати спочатку? Весь прогрес буде скинуто.")) {
-    localStorage.removeItem("s15v4");
-    location.reload();
-  }
+if (confirm("Почати спочатку? Весь прогрес буде скинуто.")) {
+localStorage.removeItem("s15v5");
+location.reload();
 }
-
+}
 function showToast(msg, icon) {
-  icon = icon || "✅";
-  var c = document.getElementById("toastContainer");
-  if (!c) return;
-  var t = document.createElement("div");
-  t.className = "toast";
-  t.innerHTML = '<span class="toast-icon">' + icon + '</span><span class="toast-message">' + msg + '</span>';
-  c.appendChild(t);
-  setTimeout(function() { t.classList.add("hiding"); setTimeout(function() { t.remove(); }, 400); }, 4000);
+icon = icon || "✅";
+var c = document.getElementById("toastContainer");
+if (!c) return;
+var t = document.createElement("div");
+t.className = "toast";
+t.innerHTML = '<span class="toast-icon">' + icon + '</span><span class="toast-message">' + msg + '</span>';
+c.appendChild(t);
+setTimeout(function() { t.classList.add("hiding"); setTimeout(function() { t.remove(); }, 400); }, 4000);
 }
-
 function showProgressModal() {
-  updS6();
-  document.getElementById("progressModal").classList.add("active");
-  var c = 0;
-  for (var i = 1; i <= 5; i++) c += ST["step" + i].c;
-  var p = Math.min(100, Math.round(c / TOTAL_TASKS * 100));
-  var ac = PT.t > 0 ? Math.round(PT.c / PT.t * 100) : 0;
-  var cs = 0;
-  for (var j = 1; j <= 5; j++) { if (SC[j]) cs++; }
-  var e = function(id, v) { var el = document.getElementById(id); if (el) el.textContent = v; };
-  e("mT", c + "/" + TOTAL_TASKS);
-  e("mC", PT.c);
-  e("mS", cs + "/5");
-  e("mA", ac + "%");
-  e("mP", p + "%");
-  var b = document.getElementById("mBar");
-  if (b) b.style.width = p + "%";
-  var l = "Початківець", em = "⭐☆☆☆☆";
-  if (p >= 76) { l = "Експерт"; em = "⭐⭐⭐⭐⭐"; }
-  else if (p >= 51) { l = "Досвідчений"; em = "⭐⭐⭐☆☆"; }
-  else if (p >= 26) { l = "Учень"; em = "⭐⭐☆☆☆"; }
-  e("mName", l);
-  e("mEmoji", em);
+updS6();
+document.getElementById("progressModal").classList.add("active");
+var c = 0;
+for (var i = 1; i <= 5; i++) c += ST["step" + i].c;
+var p = Math.min(100, Math.round(c / TOTAL_TASKS * 100));
+var ac = PT.t > 0 ? Math.round(PT.c / PT.t * 100) : 0;
+var cs = 0;
+for (var j = 1; j <= 5; j++) { if (SC[j]) cs++; }
+var e = function(id, v) { var el = document.getElementById(id); if (el) el.textContent = v; };
+e("mT", c + "/" + TOTAL_TASKS);
+e("mC", PT.c);
+e("mS", cs + "/5");
+e("mA", ac + "%");
+e("mP", p + "%");
+var b = document.getElementById("mBar");
+if (b) b.style.width = p + "%";
+var l = "Початківець", em = "⭐☆☆☆☆";
+if (p >= 76) { l = "Експерт"; em = "⭐⭐⭐⭐⭐"; }
+else if (p >= 51) { l = "Досвідчений"; em = "⭐⭐⭐☆☆"; }
+else if (p >= 26) { l = "Учень"; em = "⭐⭐☆☆☆"; }
+e("mName", l);
+e("mEmoji", em);
 }
-
 function showHelpModal() { document.getElementById("helpModal").classList.add("active"); }
 function closeModal(id) { document.getElementById(id).classList.remove("active"); }
-
 var overlays = document.querySelectorAll(".modal-overlay");
 for (var oi = 0; oi < overlays.length; oi++) {
-  overlays[oi].addEventListener("click", function(e) { if (e.target === this) this.classList.remove("active"); });
+overlays[oi].addEventListener("click", function(e) { if (e.target === this) this.classList.remove("active"); });
 }
 document.addEventListener("keydown", function(e) {
-  if (e.key === "Escape") { var ms = document.querySelectorAll(".modal-overlay.active"); for (var i = 0; i < ms.length; i++) ms[i].classList.remove("active"); }
+if (e.key === "Escape") { var ms = document.querySelectorAll(".modal-overlay.active"); for (var i = 0; i < ms.length; i++) ms[i].classList.remove("active"); }
 });
-
 document.addEventListener("DOMContentLoaded", function() { loadP(); goToMainPage(); });
 </script>
 </body>
